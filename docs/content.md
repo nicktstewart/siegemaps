@@ -19,7 +19,7 @@
 
 ## 画像と出典
 
-30階層分のWebPとサムネイルを`apps/web/public/maps/`に同梱しています。選択済みのJPEG原本は`assets/map-sources/`で管理し、サイトから配信しません。Oregon、Coastline、Kanal、Outbackは、リプレイ表示用の原図だけを`assets/map-sources/`に置いており、サイトのページはありません。選んだ版は[競技マッププールと収録状況](map-pool.md)に記録しています。画像の更新方法は[配信と軽量化](performance.md)を参照してください。`thumbnailPath`は一覧用の画像です。
+30階層分のWebPとサムネイルを`apps/web/public/maps/`に同梱しています。選択済みのJPEG原本は`assets/map-sources/`で管理し、サイトから配信しません。Oregon、Coastline、Kanal、Outback、Calypso Casinoは、リプレイ表示用の原図だけを`assets/map-sources/`に置いており、サイトのページはありません。選んだ版は[競技マッププールと収録状況](map-pool.md)に記録しています。画像の更新方法は[配信と軽量化](performance.md)を参照してください。`thumbnailPath`は一覧用の画像です。
 
 `sourceUrl`は階層の出典リンク、`sourceFile`は原図集内のファイル名または再構成SVGのリポジトリ内パスです。`sourceCredit`は画面に表示する出典名で、省略した階層はSternab氏の原図として扱います。[Sternab氏の原図集](https://drive.google.com/drive/folders/1nBG6OcSTvI3fCErspyEPWwVwxRiLRj3C)にリワーク版があるものは、該当フォルダから選んでいます。
 
@@ -30,6 +30,10 @@
 | 2階 | [R6Callouts — Lair 2F](https://r6callouts.com/maps/lair/2f.png) |
 | 1階 | [R6Callouts — Lair 1F](https://r6callouts.com/maps/lair/1f.png) |
 | 地下1階 | [R6Callouts — Lair Basement](https://r6callouts.com/maps/lair/b.png) |
+
+Calypso Casinoの4階層は、Ubisoft公式のブループリント集（[Calypso Casinoのマップページ](https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/calypso-casino)からリンクされた`r6-maps-calypso-casino-blueprints.zip`）を基にした白黒の再構成背景です。2026-12-02 JSTに、スクリプトで壁だけを残しました。白い壁を黒、黄色のハッチの破壊可能な壁を灰色、四角いハッチを破線の四角にしています。家具、装飾、照明と、全階層で同じに描かれた建物外の風景は除いています。画像は3840×2160のJPEGで、`assets/map-sources/calypso-casino/`に`b1`、`1f`、`2f`、`roof`として同梱しています。r6-dissectのキャリブレーションがこのパスと寸法を参照しているため、名前の変更、切り抜き、拡大縮小はしないでください。屋上（`roof`）は、Ubisoftの屋上図にほとんど壁が描かれていないため、壁がわずかしかありません。サイトのページと名称はまだありません。
+
+Ubisoftはこのブループリント集をファン向けの素材として公開していますが、利用条件は明記されていません。公開リポジトリでの利用可否は未確認で、確認が必要です。
 
 `layoutStatus`は背景図の確認状況、各名称の`reviewStatus`は名称の確認状況です。未確認の構造や名称を確認済みとして登録しないでください。背景が採用済みでも名称の登録・確認が終わるまでは、検索エンジンの登録対象から外します。出典の表記を残し、画像の利用条件とコードのライセンスは分けて扱います。
 

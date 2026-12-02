@@ -62,7 +62,7 @@ Bank（「Tactical Tweak」表示）、Oregon、Clubhouse、Consulate、Kanal、
 | Kanal | `Kanal/` | `b2`（最下層の通路）、`b1`、`1f`、`2f` | 原図集の`KanalM.jpg`（Middle Floor、黒背景版のみ）は1階と同じ構造の旧スタイル図で、別の階層ではないため採用していない。原図はY4S3リワーク後の構造。Y11S2の更新は見た目の改善と報じられているが、リプレイでは未確認 |
 | Outback | `Outback Rework/` | `1f`、`2f` | 原図はY6S4リワーク後の構造。Kanalと同じく、Y11S2の更新はリプレイでは未確認 |
 
-Calypso Casinoは原図集に図がありません。
+Calypso Casinoは原図集に図がないため、Ubisoft公式のブループリントから再構成した図を`assets/map-sources/calypso-casino/`に追加しました（`b1`、`1f`、`2f`、`roof`）。作り方と出典は[マップデータ](content.md)に記録しています。サイトのページと名称はまだありません。
 
 既存の収録図と同じく、各フォルダのBW版（白背景・黒い壁）を採用しています。補正していない収録階層（ConsulateやSkyscraperなど）は、BW版とバイト単位で同一です。
 
