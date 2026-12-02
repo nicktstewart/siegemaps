@@ -42,3 +42,25 @@ Ubisoftの[Villaページ](https://www.ubisoft.com/en-us/game/rainbow-six/siege/
 新規5階層は当初`layoutStatus: unverified`でした。2026-11-02 JSTに創設者の確認により、競技対象9マップの全25階層を`reviewed`としました。領事館と高層ビルは`unverified`のままです。
 
 別の制作例として、[FPS Tactician作者によるFortressリワーク図の投稿](https://www.reddit.com/r/Rainbow6/comments/1p6p05d/fortress_reworked_and_lair_blueprints/)も確認しました。今回の背景の出典はStratbookであり、この作者の図を使用したものではありません。
+
+## Y11S4のランクマッププールと原図
+
+確認日：2026-12-02 JST。
+
+Y11S4（Operation Vital Signal）のシーズンページとパッチノートには、ランクのマップ一覧がありません。[シーズンページ](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal)は、Solo/DuoとFlexを別のプレイリストにしたことだけを記載しています。そのため、[Split Fireの中間アップデート記事](https://news.ubisoft.com/en-us/article/1yzD1EJhuk6vXsTt8eP1hf/rainbow-six-siege-operation-split-fire-midseason-update-legend-division-arrives-noor-buffs-and-a-final-ranked-map-rotation)（2026-10-15）にある「最後のランクマップローテーション」15マップを基準にします。競技9マップに、Oregon、Coastline、Consulate、Kanal、Outback、Casinoを加えた構成です。[siegestrats](https://siegestrats.com/maps)もY11S4のプールとして同じ15マップを挙げています。手元のY11S4ランクのリプレイでも、OregonY11とCoastlineY10が出ています。Ubisoft公式のY11S4一覧が出たら照合し直してください。
+
+競技9マップとConsulateは収録済みです。残る5マップのうち、Sternab氏の原図集に現行版がある4マップについて、BW版を無加工で`assets/map-sources/`へ追加しました。サイトのページと名称はまだありません。追加先はr6-dissectのリプレイ表示で、ゲーム座標との対応付け（キャリブレーション）は別作業です。
+
+| マップ | 採用した原図 | 階層ファイル | 現行版との一致 |
+| --- | --- | --- | --- |
+| Oregon | `Oregon Rework/`（`OregonRWbasementBW.jpg`、`OregonRWgroundfloorBW.jpg`、`OregonRWTopFloorBW.jpg`、`OregonRWT3bw.jpg`） | `b1`、`1f`、`2f`、`3f`（塔の最上階） | Y11S4ランク7ラウンドのリプレイ（ゲーム内名OregonY11）で確認。原図のスケールバー（63.5 px/m）で重ねると、防衛側の位置の建物内率は地下100 %、1階98.9 %、2階99.9 %。旧版`Oregon/`は地下75 %、2階80 %で、一致しない |
+| Coastline | `Coastline/`（`Previous/`ではない方） | `1f`、`2f` | Y11S4ランク6ラウンドのリプレイ（CoastlineY10）で確認。2階の建物内率99.7 %。1階は89 %（`Previous/`は86 %）で、南側は未確認 |
+| Kanal | `Kanal/` | `b2`（最下層の通路）、`b1`、`1f`、`2f` | 原図はY4S3リワーク後の構造。Y11S2の更新は見た目の改善と報じられているが、リプレイでは未確認 |
+| Outback | `Outback Rework/` | `1f`、`2f` | 原図はY6S4リワーク後の構造。Kanalと同じく、Y11S2の更新はリプレイでは未確認 |
+
+Casinoは原図集に図がありません。
+
+### 現行版と合わない可能性がある図
+
+- **Bank**：Y11S4のシーズンメンテナンスで、建物の裏に攻撃側の侵入口と遮蔽物が追加されました（[シーズンページ](https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal)）。収録中の`Bank Rework`の図には、この屋外部分がありません。
+- **Yacht、Favela、Tower**：Y11S4の「Modernized Maps」で更新されました。原図集の図は更新前のものです。いずれもランクプール外で、未収録です。

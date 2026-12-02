@@ -19,7 +19,7 @@
 
 ## 画像と出典
 
-30階層分のWebPとサムネイルを`apps/web/public/maps/`に同梱しています。選択済みのJPEG原本は`assets/map-sources/`で管理し、サイトから配信しません。画像の更新方法は[配信と軽量化](performance.md)を参照してください。`thumbnailPath`は一覧用の画像です。
+30階層分のWebPとサムネイルを`apps/web/public/maps/`に同梱しています。選択済みのJPEG原本は`assets/map-sources/`で管理し、サイトから配信しません。Oregon、Coastline、Kanal、Outbackは、リプレイ表示用の原図だけを`assets/map-sources/`に置いており、サイトのページはありません。選んだ版は[競技マッププールと収録状況](map-pool.md)に記録しています。画像の更新方法は[配信と軽量化](performance.md)を参照してください。`thumbnailPath`は一覧用の画像です。
 
 `sourceUrl`は階層の出典リンク、`sourceFile`は原図集内のファイル名または再構成SVGのリポジトリ内パスです。`sourceCredit`は画面に表示する出典名で、省略した階層はSternab氏の原図として扱います。[Sternab氏の原図集](https://drive.google.com/drive/folders/1nBG6OcSTvI3fCErspyEPWwVwxRiLRj3C)にリワーク版があるものは、該当フォルダから選んでいます。
 
