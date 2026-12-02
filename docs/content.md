@@ -31,7 +31,7 @@
 | 1階 | [R6Callouts — Lair 1F](https://r6callouts.com/maps/lair/1f.png) |
 | 地下1階 | [R6Callouts — Lair Basement](https://r6callouts.com/maps/lair/b.png) |
 
-Calypso Casinoの4階層は、Ubisoft公式のブループリント集（[Calypso Casinoのマップページ](https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/calypso-casino)からリンクされた`r6-maps-calypso-casino-blueprints.zip`）を基にした白黒の再構成背景です。2026-12-02 JSTに、スクリプトで壁だけを残しました。白い壁を黒、黄色のハッチの破壊可能な壁を灰色、四角いハッチを破線の四角にしています。家具、装飾、照明と、全階層で同じに描かれた建物外の風景は除いています。画像は3840×2160のJPEGで、`assets/map-sources/calypso-casino/`に`b1`、`1f`、`2f`、`roof`として同梱しています。r6-dissectのキャリブレーションがこのパスと寸法を参照しているため、名前の変更、切り抜き、拡大縮小はしないでください。屋上（`roof`）は、Ubisoftの屋上図にほとんど壁が描かれていないため、壁がわずかしかありません。サイトのページと名称はまだありません。
+Calypso Casinoの4階層は、Ubisoft公式のブループリント集（[Calypso Casinoのマップページ](https://www.ubisoft.com/en-us/game/rainbow-six/siege/game-info/maps/calypso-casino)からリンクされた`r6-maps-calypso-casino-blueprints.zip`）を基にした白黒の再構成背景です。2026-12-02 JSTに、スクリプトで壁だけを残しました。白い壁を黒、黄色のハッチの破壊可能な壁を灰色、四角いハッチを破線の四角にしています。家具、装飾、照明と、全階層で同じに描かれた建物外の風景は除いています。同日、カジノを大きく表示するため、ブループリントの画素（x 1406、y 310）を起点にカジノ周辺を切り抜いて2.5倍に拡大し、タイトルと外枠をその大きさで描き直しました。画像はSternab氏の原図と同じ5000×3750のJPEGで、`assets/map-sources/calypso-casino/`に`b1`、`1f`、`2f`、`roof`として同梱しています。r6-dissectのキャリブレーションがこのパスと寸法を参照しているため、名前の変更、切り抜き、拡大縮小はしないでください。屋上（`roof`）は、Ubisoftの屋上図にほとんど壁が描かれていないため、壁がわずかしかありません。サイトのページと名称はまだありません。
 
 Ubisoftはこのブループリント集をファン向けの素材として公開していますが、利用条件は明記されていません。公開リポジトリでの利用可否は未確認で、確認が必要です。
 
